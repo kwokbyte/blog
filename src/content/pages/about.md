@@ -1,37 +1,69 @@
 ---
-title: "About"
-description: "A bit about me and this blog."
+title: "关于我"
+description: "关于 kwokbyte 的个人介绍"
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+# 👋 你好，我是 kwokbyte
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+```bash
+$ whoami
+kwokbyte
+```
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+一名热爱技术的开发者，目前就职于 ByteDance。对系统底层、分布式系统和编程语言设计有着浓厚的兴趣。
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+---
 
-## Features
+## 🔧 技术栈
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
+```bash
+$ cat /etc/skills
+```
 
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
+| 领域         | 技术                                |
+| ------------ | ----------------------------------- |
+| **编程语言** | Go, Rust, C/C++, Python, TypeScript |
+| **后端开发** | 分布式系统, 微服务架构, 数据库设计  |
+| **系统底层** | Linux 内核, 网络协议, 性能优化      |
+| **开发工具** | Vim, Git, Docker, Kubernetes        |
 
-and so much more.
+---
 
-## Show your support
+## 💭 关于这个博客
 
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
+```bash
+$ cat ~/blog/README.md
+```
 
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
+这是我的个人技术博客，主要用来：
 
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
+- **记录学习** - 把学到的知识整理成体系
+- **分享经验** - 希望能帮到遇到同样问题的人
+- **深度思考** - 写作是最好的思考方式
+- **开源精神** - 知识应该自由流动
 
-Kyay zuu! 🙏🏼
+你在这里会看到：
+
+- 技术原理的深度解析
+- 编程实践和最佳实践
+- 系统设计和架构思考
+- 开源项目和工具推荐
+- 偶尔的技术随笔和人生感悟
+
+---
+
+## 📬 联系方式
+
+欢迎通过以下方式找到我：
+
+- **GitHub**: [@kwokbyte](https://github.com/kwokbyte)
+- **Email**: cherrypicker404@gmail.com
+
+如果对文章有任何疑问或建议，欢迎在评论区或通过邮件交流。
+
+---
+
+```bash
+$ echo "感谢访问，欢迎常来！"
+感谢访问，欢迎常来！
+```
