@@ -1,166 +1,172 @@
-# AstroPaper 📄
-
-![AstroPaper](public/default-og.jpg)
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/community/file/1356898632249991861)
-![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![GitHub](https://img.shields.io/github/license/satnaing/astro-paper?color=%232F3741&style=for-the-badge)
-[![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-%23FE5196?logo=conventionalcommits&logoColor=white&style=for-the-badge)](https://conventionalcommits.org)
-[![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg?style=for-the-badge)](http://commitizen.github.io/cz-cli/)
-
-AstroPaper is a minimal, responsive, accessible and SEO-friendly Astro blog theme. This theme is designed and crafted based on [my personal blog](https://satnaing.dev/blog).
-
-Read [the blog posts](https://astro-paper.pages.dev/posts/) or check [the README Documentation Section](#-documentation) for more info.
-
-## 🔥 Features
-
-- [x] type-safe markdown
-- [x] super fast performance
-- [x] accessible (Keyboard/VoiceOver)
-- [x] responsive (mobile ~ desktops)
-- [x] SEO-friendly
-- [x] light & dark mode
-- [x] static search ([Pagefind](https://pagefind.app/))
-- [x] draft posts & pagination
-- [x] sitemap & rss feed
-- [x] MDX support
-- [x] collapsible table of contents
-- [x] followed best practices
-- [x] highly customizable
-- [x] dynamic OG image generation for blog posts ([Blog Post](https://astro-paper.pages.dev/posts/dynamic-og-image-generation-in-astropaper-blog-posts/))
-- [x] i18n ready
-
-_Note: I've tested screen-reader accessibility of AstroPaper using **VoiceOver** on Mac and **TalkBack** on Android. I couldn't test all other screen-readers out there. However, accessibility enhancements in AstroPaper should be working fine on others as well._
-
-## ✅ Lighthouse Score
-
-<p align="center">
-  <a href="https://pagespeed.web.dev/report?url=https%3A%2F%2Fastro-paper.pages.dev%2F&form_factor=desktop">
-    <img width="710" alt="AstroPaper Lighthouse Score" src="AstroPaper-lighthouse-score.svg">
-  </a>
-</p>
-
-## 🚀 Project Structure
-
-Inside of AstroPaper, you'll see the following folders and files:
+# kwokbyte's Blog 🖥️
 
 ```bash
-/
-├── public/
-│   ├── pagefind/          # auto-generated on build
-│   ├── favicon.svg
-│   └── default-og.jpg
-├── src/
-│   ├── assets/
-│   │   ├── icons/
-│   │   └── images/
-│   ├── components/
-│   ├── content/
-│   │   ├── pages/
-│   │   │   └── about.md
-│   │   └── posts/
-│   │       └── some-blog-posts.md
-│   ├── i18n/
-│   ├── layouts/
-│   ├── pages/
-│   ├── scripts/
-│   ├── styles/
-│   ├── types/
-│   ├── utils/
-│   ├── config.ts
-│   └── content.config.ts
-├── astro-paper.config.ts  # user-defined configurations
-└── astro.config.ts
+$ echo "Welcome to my tech blog!"
+Welcome to my tech blog!
 ```
 
-All blog posts are stored in the `src/content/posts/` directory. You can organise posts into subdirectories — the subdirectory name becomes part of the post URL.
-
-## 📖 Documentation
-
-Documentation can be read in two formats\_ _markdown_ & _blog post_.
-
-- Configuration - [markdown](src/content/posts/how-to-configure-astropaper-theme.md) | [blog post](https://astro-paper.pages.dev/posts/how-to-configure-astropaper-theme/)
-- Add Posts - [markdown](src/content/posts/adding-new-post.md) | [blog post](https://astro-paper.pages.dev/posts/adding-new-posts-in-astropaper-theme/)
-- Customize Color Schemes - [markdown](src/content/posts/customizing-astropaper-theme-color-schemes.md) | [blog post](https://astro-paper.pages.dev/posts/customizing-astropaper-theme-color-schemes/)
-- Predefined Color Schemes - [markdown](src/content/posts/predefined-color-schemes.md) | [blog post](https://astro-paper.pages.dev/posts/predefined-color-schemes/)
-
-## 💻 Tech Stack
-
-**Main Framework** - [Astro](https://astro.build/)  
-**Type Checking** - [TypeScript](https://www.typescriptlang.org/)  
-**Styling** - [TailwindCSS](https://tailwindcss.com/)  
-**UI/UX** - [Figma Design File](https://www.figma.com/community/file/1356898632249991861)  
-**Static Search** - [Pagefind](https://pagefind.app/)  
-**Icons** - [Tablers](https://tabler-icons.io/)  
-**Code Formatting** - [Prettier](https://prettier.io/)  
-**Deployment** - [Cloudflare Pages](https://pages.cloudflare.com/)  
-**Linting** - [ESLint](https://eslint.org)  
-**Dynamic OG images** - [Satori](https://github.com/vercel/satori) + [Sharp](https://sharp.pixelplumbing.com/) + [Astro Fonts](https://docs.astro.build/en/guides/fonts/)
-
-## 👨🏻‍💻 Running Locally
-
-You can start using this project locally by running the following command in your desired directory:
-
-```bash
-# pnpm
-pnpm create astro@latest --template satnaing/astro-paper
-
-# npm
-npm create astro@latest -- --template satnaing/astro-paper
-
-# yarn
-yarn create astro --template satnaing/astro-paper
-
-# bun
-bun create astro@latest -- --template satnaing/astro-paper
-```
-
-Then start the project by running the following commands:
-
-```bash
-# install dependencies if you haven't done so in the previous step.
-pnpm install
-
-# start running the project
-pnpm dev
-```
-
-## Google Site Verification (optional)
-
-You can add your [Google Site Verification HTML tag](https://support.google.com/webmasters/answer/9008080#meta_tag_verification&zippy=%2Chtml-tag) by setting `site.googleVerification` in `astro-paper.config.ts`:
-
-```ts file="astro-paper.config.ts"
-export default defineAstroPaperConfig({
-  site: {
-    // ...
-    googleVerification: "your-google-site-verification-value",
-  },
-  // ...
-});
-```
-
-> See [this discussion](https://github.com/satnaing/astro-paper/discussions/334#discussioncomment-10139247) for adding AstroPaper to the Google Search Console.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command          | Action                                                                                                                           |
-| :--------------- | :------------------------------------------------------------------------------------------------------------------------------- |
-| `pnpm install`   | Installs dependencies                                                                                                            |
-| `pnpm dev`       | Starts local dev server at `localhost:4321`                                                                                      |
-| `pnpm build`     | Type-checks, builds the site, runs Pagefind indexing, and copies the index to `public/pagefind/`                                 |
-| `pnpm preview`   | Preview your build locally, before deploying                                                                                     |
-| `pnpm sync`      | Generates TypeScript types for all Astro modules. [Learn more](https://docs.astro.build/en/reference/cli-reference/#astro-sync). |
-| `pnpm astro ...` | Run CLI commands like `astro add`, `astro check`                                                                                 |
-
-## ✨ Feedback & Suggestions
-
-If you have any suggestions/feedback, you can contact me via [my email](mailto:satnaingdev+astropaper@gmail.com). Alternatively, feel free to open an issue if you find bugs or want to request new features.
-
-## 📜 License
-
-Licensed under the MIT License, Copyright © 2026
+基于 [AstroPaper](https://github.com/satnaing/astro-paper) 主题构建的个人技术博客，采用终端命令行风格设计。
 
 ---
 
-Made with 🤍 by [Sat Naing](https://satnaing.dev) 👨🏻‍💻 and [contributors](https://github.com/satnaing/astro-paper/graphs/contributors).
+## ✨ 特性
+
+| 特性              | 说明                           |
+| ----------------- | ------------------------------ |
+| ⚡ **极速性能**   | Astro 静态构建，几乎零加载时间 |
+| 🌙 **明暗模式**   | 自动跟随系统，支持手动切换     |
+| 🔍 **全站搜索**   | Pagefind 静态搜索              |
+| 📱 **响应式设计** | 完美适配移动端到桌面端         |
+| 📡 **RSS 订阅**   | 自动生成 RSS Feed              |
+| 🎨 **终端风格**   | 独特的命令行技术美学           |
+
+---
+
+## 🚀 快速开始
+
+### 环境要求
+
+```bash
+$ node --version
+v20.0.0+
+
+$ pnpm --version
+8.0.0+
+```
+
+### 本地开发
+
+```bash
+# 安装依赖
+$ pnpm install
+
+# 启动开发服务器
+$ pnpm dev
+# 🚀 Local: http://localhost:4321
+
+# 构建生产版本
+$ pnpm build
+
+# 预览构建结果
+$ pnpm preview
+```
+
+---
+
+## 📂 项目结构
+
+```bash
+$ tree -L 2 -I 'node_modules|dist'
+.
+├── public/                 # 静态资源
+│   ├── favicon.svg
+│   └── default-og.jpg
+├── src/
+│   ├── content/
+│   │   ├── pages/         # 固定页面（About）
+│   │   └── posts/         # 博客文章
+│   ├── styles/            # 主题样式
+│   ├── components/        # 组件
+│   ├── layouts/           # 布局模板
+│   ├── i18n/              # 国际化
+│   └── utils/             # 工具函数
+├── astro-paper.config.ts  # 博客配置文件 ⭐
+└── astro.config.ts        # Astro 框架配置
+```
+
+---
+
+## ✍️ 写文章
+
+### 新建文章
+
+在 `src/content/posts/` 下创建 `.md` 或 `.mdx` 文件：
+
+```markdown
+---
+title: "文章标题"
+description: "文章简短描述"
+pubDatetime: 2026-06-17
+tags:
+  - 技术
+  - Rust
+featured: false
+draft: false
+---
+
+文章内容开始...
+```
+
+### 风格指南
+
+本博客采用终端命令行风格排版，参考 [写作风格指南](src/content/posts/_style-guide.md)。
+
+常用命令模板：
+
+```bash
+$ echo "标题文本"        # 开篇标题
+$ cat 文件路径           # 展示内容
+$ tree 目录              # 展示结构
+$ grep "关键词"          # 筛选信息
+```
+
+---
+
+## ⚙️ 配置说明
+
+主要配置在 `astro-paper.config.ts`：
+
+```typescript
+site: {
+  url: "https://你的域名",
+  title: "博客标题",
+  description: "博客描述",
+  author: "你的名字",
+  profile: "你的个人主页",
+  timezone: "Asia/Shanghai",
+}
+```
+
+---
+
+## 📦 部署
+
+推荐使用 [Vercel](https://vercel.com) 或 [Cloudflare Pages](https://pages.cloudflare.com/) 部署：
+
+```bash
+# 连接 GitHub 仓库后自动部署
+# 无需额外配置，推送代码即自动构建
+```
+
+---
+
+## 🔄 同步上游更新
+
+本博客基于 AstroPaper 主题，如需同步上游更新：
+
+```bash
+# 添加上游远程
+$ git remote add upstream https://github.com/satnaing/astro-paper.git
+
+# 获取并合并更新
+$ git fetch upstream
+$ git merge upstream/main
+```
+
+---
+
+## 📬 联系方式
+
+```bash
+$ grep "contact" ~/.profile
+```
+
+- **GitHub**: [@kwokbyte](https://github.com/kwokbyte)
+- **Email**: cherrypicker404@gmail.com
+
+---
+
+```bash
+$ echo "Happy blogging! 🚀"
+Happy blogging! 🚀
+```
