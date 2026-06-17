@@ -8,7 +8,7 @@ export default defineAstroPaperConfig({
     author: "kwokbyte",
     profile: "https://github.com/kwokbyte",
     ogImage: "default-og.jpg",
-    lang: "zh-CN",
+    lang: "en",
     timezone: "Asia/Shanghai",
     dir: "ltr",
   },
